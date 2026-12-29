@@ -128,5 +128,5 @@ Make sure to select devices that report having the desired IoT components with n
 :::
 
 :::warning[Communicating transparantly with embServe and container workloads]
-Due to the communication constraints of Far-Edge IoT devices, workloads running in these devices may not expose the same APIs as their container conterparts. FITA supports communication adapters to proxy Far-Edge workloads communication through compatible APIs. Check the [Workload Communication Adapter](./workload-communication-adapter) docs.
+Due to the communication constraints of Far-Edge IoT devices, workloads running in these devices may not expose the same APIs as their container conterparts. FITA supports communication adapters to proxy Far-Edge workloads communication through compatible APIs. Check the [Workload Communication Adapter](./workload-communication-adapter.md) docs.
 :::
